@@ -99,7 +99,7 @@ For more information on the different targets, run `make help` or read the comme
 
 ## Changes
 
-Change log for the user-facing system modules may be found in [CHANGES.md](CHANGES.md).
+Change log for the user-facing system modules may be found in [CHANGES.md](https://github.com/overture-stack/score/blob/develop/CHANGES.md).
 
 ## License
 
