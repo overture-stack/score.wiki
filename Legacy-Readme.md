@@ -29,11 +29,11 @@ See module-specific documentation below.
 ## Modules
 Top level system modules:
 
-- [Core](score-core/README.md)
-- [Client](score-client/README.md)
-- [File System](score-fs/README.md)
-- [Server](score-server/README.md)
-- [Test](score-test/README.md)
+- [Core](https://github.com/overture-stack/score/blob/develop/score-core/README.md)
+- [Client](https://github.com/overture-stack/score/blob/develop/score-client/README.md)
+- [File System](https://github.com/overture-stack/score/blob/develop/score-fs/README.md)
+- [Server](https://github.com/overture-stack/score/blob/develop/score-server/README.md)
+- [Test](https://github.com/overture-stack/score/blob/develop/score-test/README.md)
 
 ## Development
 Several `make` targets are provided for locally deploying dependent services using docker. 
