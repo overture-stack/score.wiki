@@ -1,4 +1,4 @@
-# :construction: Developer Wiki :construction: 
+### :construction: Developer Wiki :construction: 
 
 We're excited to have you here. This wiki is here to help you develop and implement Score within your software stack. Please don't hesitate to contact us with any questions, comments, or suggestions. We're here to help and can't wait to see what you create. Thank you for being a part of the Overture-Stack community!
 
