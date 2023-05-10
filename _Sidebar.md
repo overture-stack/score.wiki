@@ -1,6 +1,6 @@
 ***
 ### [Home](https://github.com/overture-stack/score/wiki/Home)
-### [Legacy Readme]https://github.com/overture-stack/score/wiki/Legacy-Readme)
+### [Legacy Readme](https://github.com/overture-stack/score/wiki/Legacy-Readme)
 ***
 ### Project Description
 ### Developer Setup
